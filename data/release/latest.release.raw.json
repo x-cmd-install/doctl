@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 872,
       "digest": "sha256:97b906f972e99b12295c76ba9037a7f5128025959e10329d3c05466f0bfbf956",
-      "download_count": 15,
+      "download_count": 222,
       "created_at": "2026-12-01T15:08:47Z",
       "updated_at": "2026-12-01T15:08:47Z",
       "browser_download_url": "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-checksums.sha256"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 25833438,
       "digest": "sha256:e625a573a6abbd2e93de3dd8cacf9a577eede2329b2fa2ab1b95679fa515a2db",
-      "download_count": 4,
+      "download_count": 30,
       "created_at": "2026-12-01T15:08:45Z",
       "updated_at": "2026-12-01T15:08:46Z",
       "browser_download_url": "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-darwin-amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 24302263,
       "digest": "sha256:ead46d6df002047616e9b24caef85480bbcadc9a5ae02bb7948984fdb731b8bb",
-      "download_count": 13,
+      "download_count": 129,
       "created_at": "2026-12-01T15:08:42Z",
       "updated_at": "2026-12-01T15:08:44Z",
       "browser_download_url": "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-darwin-arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 23473180,
       "digest": "sha256:4b740d3fd0c4b891adbd3e293e908a13dfc48f83a4f1de5983477977c8041aa3",
-      "download_count": 1,
+      "download_count": 7,
       "created_at": "2026-12-01T15:08:42Z",
       "updated_at": "2026-12-01T15:08:44Z",
       "browser_download_url": "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-linux-386.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 24706084,
       "digest": "sha256:e5cea4c3ea7aaf2e903da0c8ad3498b6f346bbb13fa35a15135dc132dd5fdefe",
-      "download_count": 1643,
+      "download_count": 25265,
       "created_at": "2026-12-01T15:08:42Z",
       "updated_at": "2026-12-01T15:08:44Z",
       "browser_download_url": "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-linux-amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 22655784,
       "digest": "sha256:04714f5c58d5af5e78461a032f9a9122ee08eceb7f7a7dee645a3ea2cce9f48a",
-      "download_count": 61,
+      "download_count": 796,
       "created_at": "2026-12-01T15:08:42Z",
       "updated_at": "2026-12-01T15:08:44Z",
       "browser_download_url": "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-linux-arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 34132634,
       "digest": "sha256:07b413bc7a137eef63ed7ae26a64e55dd234e734fe31fa1f9bb2a7e9b501d5c0",
-      "download_count": 1,
+      "download_count": 9,
       "created_at": "2026-12-01T15:08:46Z",
       "updated_at": "2026-12-01T15:08:48Z",
       "browser_download_url": "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-source.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 24172454,
       "digest": "sha256:8a6a29000b7bfa885abc7f03893cbee6895315301e701e8caa220a37fc52ea3d",
-      "download_count": 7,
+      "download_count": 29,
       "created_at": "2026-12-01T15:08:44Z",
       "updated_at": "2026-12-01T15:08:46Z",
       "browser_download_url": "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-windows-386.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 25155949,
       "digest": "sha256:f461bee2b37719b6e73ded18e2d5166348e3579184e4711a04623406098152d6",
-      "download_count": 14,
+      "download_count": 245,
       "created_at": "2026-12-01T15:08:44Z",
       "updated_at": "2026-12-01T15:08:46Z",
       "browser_download_url": "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-windows-amd64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 22907302,
       "digest": "sha256:50a6270362475187bba339c9a3afcfb6e3d718badcc3c79208d619da73d07231",
-      "download_count": 13,
+      "download_count": 37,
       "created_at": "2026-12-01T15:08:45Z",
       "updated_at": "2026-12-01T15:08:46Z",
       "browser_download_url": "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-windows-arm64.zip"

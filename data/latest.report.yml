@@ -2,98 +2,98 @@ about:
   description: "The official command line interface for the DigitalOcean API."
   license: Apache-2.0
   homepage: https://docs.digitalocean.com/reference/doctl/
-  head: 62e5fa6
+  head: 28cd1c1
   archived: false
   latestVersion: "v2.12.2"
   latestRelease: "v2.12.2"
   latestPrerelease: "v2.2.0"
-  collectedAt: 2026-12-01T16:54:05Z
+  collectedAt: 2026-12-03T00:15:54Z
 timeline:
   created: 2015-05-29
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 2026-12-01
   lastRelease: 2026-12-01
   lastPrerelease: 2026-11-04
 popularity:
   star: 3456
   watcher: 125
-  fork: 551
+  fork: 555
   release: 311
   contributor: 289
-  pullRequest: 1617
+  pullRequest: 1621
   issue: 539
 language:
-  Go: 7240665
+  Go: 7395662
   Shell: 14420
   HTML: 7602
   Makefile: 5061
   Dockerfile: 659
-totalBytes: 7268407
+totalBytes: 7423404
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-03
     release: 16
     mergedPR: 49
-    openPR: 25
+    openPR: 23
     closedIssue: 0
     openIssue: 2
-    commit: 50
+    commit: 53
   last60d:
-    since: 2026-10-02
+    since: 2026-10-04
     release: 32
-    mergedPR: 104
+    mergedPR: 107
     openPR: 43
     closedIssue: 0
     openIssue: 3
-    commit: 99
+    commit: 102
   last90d:
-    since: 2026-09-02
-    release: 57
-    mergedPR: 156
-    openPR: 56
+    since: 2026-09-04
+    release: 54
+    mergedPR: 152
+    openPR: 57
     closedIssue: 0
     openIssue: 3
-    commit: 128
+    commit: 131
   last180d:
-    since: 2026-06-04
+    since: 2026-06-06
     release: 100
-    mergedPR: 217
-    openPR: 67
+    mergedPR: 219
+    openPR: 68
     closedIssue: 2
     openIssue: 7
-    commit: 152
+    commit: 155
   last360d:
-    since: 2025-12-06
+    since: 2025-12-08
     release: 100
-    mergedPR: 250
-    openPR: 75
+    mergedPR: 253
+    openPR: 76
     closedIssue: 6
     openIssue: 14
-    commit: 186
+    commit: 189
   last720d:
-    since: 2024-12-11
+    since: 2024-12-13
     release: 100
-    mergedPR: 356
-    openPR: 88
+    mergedPR: 359
+    openPR: 89
     closedIssue: 16
     openIssue: 33
-    commit: 293
+    commit: 294
 total:
   release: 311
-  mergedPR: 1396
-  openPR: 94
+  mergedPR: 1399
+  openPR: 95
   closedIssue: 427
   openIssue: 112
-  commit: 2732
+  commit: 2735
 ---
 path: /home/runner/.x-repo/github.com/digitalocean/doctl
-collectedAt: 2026-12-01T16:54:13Z
+collectedAt: 2026-12-03T00:16:06Z
 loc:
   Go:
-    code: 1128263
-    comments: 163142
-    blanks: 119302
-    files: 3783
+    code: 1131756
+    comments: 163495
+    blanks: 119619
+    files: 3790
   Xml:
     code: 41939
     comments: 72
@@ -190,23 +190,23 @@ loc:
     blanks: 157
     files: 16
 total:
-  code: 1210224
-  comments: 197673
-  blanks: 134383
-  files: 4540
+  code: 1213717
+  comments: 198026
+  blanks: 134700
+  files: 4547
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/digitalocean/doctl
-  commit: fea0884203e941666033d52c8234459dba1f2407
+  commit: 62e5fa602078d6827c0e7b8889ae2d91262f197e
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 7.1
+score: 7.2
 checks:
   - name: Code-Review
-    score: 9
-    reason: Found 28/30 approved changesets -- score normalized to 9
+    score: 10
+    reason: all changesets reviewed
     details: null
   - name: Maintained
     score: 10
@@ -226,15 +226,15 @@ checks:
       - 'Warn: no topLevel permission defined: .github/workflows/snapcraft-candidate.yml:1'
       - 'Warn: no topLevel permission defined: .github/workflows/typos.yml:1'
       - 'Info: no jobLevel write permissions found'
-  - name: CII-Best-Practices
-    score: 2
-    reason: 'badge detected: InProgress'
-    details: null
   - name: Binary-Artifacts
     score: 9
     reason: binaries present in source code
     details:
       - 'Warn: binary detected: doctl-dev:1'
+  - name: CII-Best-Practices
+    score: 2
+    reason: 'badge detected: InProgress'
+    details: null
   - name: Fuzzing
     score: 0
     reason: project is not fuzzed
@@ -254,19 +254,19 @@ checks:
       - 'Info: Found linked content: github.com/digitalocean/.github/SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/digitalocean/.github/SECURITY.md:1'
       - 'Info: Found text in security policy: github.com/digitalocean/.github/SECURITY.md:1'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
   - name: Signed-Releases
     score: 10
     reason: 5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
     details:
-      - 'Info: immutable release: v2.7.0: https://api.github.com/repos/digitalocean/doctl/releases/451654023'
-      - 'Info: immutable release: v2.6.0: https://api.github.com/repos/digitalocean/doctl/releases/448698084'
-      - 'Info: immutable release: v2.5.2: https://api.github.com/repos/digitalocean/doctl/releases/447305710'
-      - 'Info: immutable release: v2.5.1: https://api.github.com/repos/digitalocean/doctl/releases/447290569'
-      - 'Info: immutable release: v2.5.0: https://api.github.com/repos/digitalocean/doctl/releases/444335068'
+      - 'Info: immutable release: v2.12.2: https://api.github.com/repos/digitalocean/doctl/releases/464952670'
+      - 'Info: immutable release: v2.12.1: https://api.github.com/repos/digitalocean/doctl/releases/464540541'
+      - 'Info: immutable release: v2.12.0: https://api.github.com/repos/digitalocean/doctl/releases/464352972'
+      - 'Info: immutable release: v2.11.0: https://api.github.com/repos/digitalocean/doctl/releases/459219595'
+      - 'Info: immutable release: v2.10.0: https://api.github.com/repos/digitalocean/doctl/releases/458462404'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
   - name: Packaging
     score: 10
     reason: packaging workflow detected
@@ -280,23 +280,23 @@ checks:
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
     details:
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/beta-release.yml:31: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/beta-release.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/beta-release.yml:37: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/beta-release.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/beta-release.yml:50: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/beta-release.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/beta-release.yml:56: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/beta-release.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/beta-release.yml:61: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/beta-release.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/beta-release.yml:70: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/beta-release.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/beta-release.yml:31: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/beta-release.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/beta-release.yml:37: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/beta-release.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:22: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/ci.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/ci.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yml:68: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/release.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:74: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/release.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:77: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/release.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yml:17: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/release.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yml:22: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/release.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yml:35: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/release.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:43: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/release.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yml:49: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/release.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:54: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/release.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yml:68: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/release.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:74: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/release.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:77: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/release.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/snapcraft-candidate.yml:14: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/snapcraft-candidate.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/snapcraft-candidate.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/snapcraft-candidate.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/snapcraft-candidate.yml:23: update your workflow using https://app.stepsecurity.io/secureworkflow/digitalocean/doctl/snapcraft-candidate.yml/main?enable=pin'
@@ -312,4 +312,4 @@ checks:
       - 'Info:   0 out of   3 containerImage dependencies pinned'
       - 'Info:   1 out of   3 goCommand dependencies pinned'
 ---
-{"id":464952670,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAi1mvs4btp1e","tag_name":"v2.12.2","target_commitish":"main","name":"v2.12.2","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-01T15:02:54Z","updated_at":"2026-12-01T15:08:49Z","published_at":"2026-12-01T15:08:49Z","assets":[{"id":817936968,"node_id":"RA_kwDOAi1mvs4wwLpI","name":"doctl-2.12.2-checksums.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":872,"digest":"sha256:97b906f972e99b12295c76ba9037a7f5128025959e10329d3c05466f0bfbf956","download_count":15,"created_at":"2026-12-01T15:08:47Z","updated_at":"2026-12-01T15:08:47Z"},{"id":817936870,"node_id":"RA_kwDOAi1mvs4wwLnm","name":"doctl-2.12.2-darwin-amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":25833438,"digest":"sha256:e625a573a6abbd2e93de3dd8cacf9a577eede2329b2fa2ab1b95679fa515a2db","download_count":4,"created_at":"2026-12-01T15:08:45Z","updated_at":"2026-12-01T15:08:46Z"},{"id":817936725,"node_id":"RA_kwDOAi1mvs4wwLlV","name":"doctl-2.12.2-darwin-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":24302263,"digest":"sha256:ead46d6df002047616e9b24caef85480bbcadc9a5ae02bb7948984fdb731b8bb","download_count":13,"created_at":"2026-12-01T15:08:42Z","updated_at":"2026-12-01T15:08:44Z"},{"id":817936703,"node_id":"RA_kwDOAi1mvs4wwLk_","name":"doctl-2.12.2-linux-386.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":23473180,"digest":"sha256:4b740d3fd0c4b891adbd3e293e908a13dfc48f83a4f1de5983477977c8041aa3","download_count":1,"created_at":"2026-12-01T15:08:42Z","updated_at":"2026-12-01T15:08:44Z"},{"id":817936714,"node_id":"RA_kwDOAi1mvs4wwLlK","name":"doctl-2.12.2-linux-amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":24706084,"digest":"sha256:e5cea4c3ea7aaf2e903da0c8ad3498b6f346bbb13fa35a15135dc132dd5fdefe","download_count":1643,"created_at":"2026-12-01T15:08:42Z","updated_at":"2026-12-01T15:08:44Z"},{"id":817936734,"node_id":"RA_kwDOAi1mvs4wwLle","name":"doctl-2.12.2-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":22655784,"digest":"sha256:04714f5c58d5af5e78461a032f9a9122ee08eceb7f7a7dee645a3ea2cce9f48a","download_count":61,"created_at":"2026-12-01T15:08:42Z","updated_at":"2026-12-01T15:08:44Z"},{"id":817936950,"node_id":"RA_kwDOAi1mvs4wwLo2","name":"doctl-2.12.2-source.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":34132634,"digest":"sha256:07b413bc7a137eef63ed7ae26a64e55dd234e734fe31fa1f9bb2a7e9b501d5c0","download_count":1,"created_at":"2026-12-01T15:08:46Z","updated_at":"2026-12-01T15:08:48Z"},{"id":817936864,"node_id":"RA_kwDOAi1mvs4wwLng","name":"doctl-2.12.2-windows-386.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":24172454,"digest":"sha256:8a6a29000b7bfa885abc7f03893cbee6895315301e701e8caa220a37fc52ea3d","download_count":7,"created_at":"2026-12-01T15:08:44Z","updated_at":"2026-12-01T15:08:46Z"},{"id":817936841,"node_id":"RA_kwDOAi1mvs4wwLnJ","name":"doctl-2.12.2-windows-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":25155949,"digest":"sha256:f461bee2b37719b6e73ded18e2d5166348e3579184e4711a04623406098152d6","download_count":14,"created_at":"2026-12-01T15:08:44Z","updated_at":"2026-12-01T15:08:46Z"},{"id":817936865,"node_id":"RA_kwDOAi1mvs4wwLnh","name":"doctl-2.12.2-windows-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":22907302,"digest":"sha256:50a6270362475187bba339c9a3afcfb6e3d718badcc3c79208d619da73d07231","download_count":13,"created_at":"2026-12-01T15:08:45Z","updated_at":"2026-12-01T15:08:46Z"}],"body":"## Changelog\n* 62e5fa602078d6827c0e7b8889ae2d91262f197e Signup onboarding messages (#2168)\n* 6f47ef4e773e5e2adcaf31329573031097172747 Honor --context when saving signup OAuth credentials (#2167)\n* f35218d48add7bdd39b65f68fbe93ec00251da57 Make doctl signup complete OAuth after registration (#2166)\n\n"}
+{"id":464952670,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAi1mvs4btp1e","tag_name":"v2.12.2","target_commitish":"main","name":"v2.12.2","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-01T15:02:54Z","updated_at":"2026-12-01T15:08:49Z","published_at":"2026-12-01T15:08:49Z","assets":[{"id":817936968,"node_id":"RA_kwDOAi1mvs4wwLpI","name":"doctl-2.12.2-checksums.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":872,"digest":"sha256:97b906f972e99b12295c76ba9037a7f5128025959e10329d3c05466f0bfbf956","download_count":222,"created_at":"2026-12-01T15:08:47Z","updated_at":"2026-12-01T15:08:47Z"},{"id":817936870,"node_id":"RA_kwDOAi1mvs4wwLnm","name":"doctl-2.12.2-darwin-amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":25833438,"digest":"sha256:e625a573a6abbd2e93de3dd8cacf9a577eede2329b2fa2ab1b95679fa515a2db","download_count":30,"created_at":"2026-12-01T15:08:45Z","updated_at":"2026-12-01T15:08:46Z"},{"id":817936725,"node_id":"RA_kwDOAi1mvs4wwLlV","name":"doctl-2.12.2-darwin-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":24302263,"digest":"sha256:ead46d6df002047616e9b24caef85480bbcadc9a5ae02bb7948984fdb731b8bb","download_count":129,"created_at":"2026-12-01T15:08:42Z","updated_at":"2026-12-01T15:08:44Z"},{"id":817936703,"node_id":"RA_kwDOAi1mvs4wwLk_","name":"doctl-2.12.2-linux-386.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":23473180,"digest":"sha256:4b740d3fd0c4b891adbd3e293e908a13dfc48f83a4f1de5983477977c8041aa3","download_count":7,"created_at":"2026-12-01T15:08:42Z","updated_at":"2026-12-01T15:08:44Z"},{"id":817936714,"node_id":"RA_kwDOAi1mvs4wwLlK","name":"doctl-2.12.2-linux-amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":24706084,"digest":"sha256:e5cea4c3ea7aaf2e903da0c8ad3498b6f346bbb13fa35a15135dc132dd5fdefe","download_count":25265,"created_at":"2026-12-01T15:08:42Z","updated_at":"2026-12-01T15:08:44Z"},{"id":817936734,"node_id":"RA_kwDOAi1mvs4wwLle","name":"doctl-2.12.2-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":22655784,"digest":"sha256:04714f5c58d5af5e78461a032f9a9122ee08eceb7f7a7dee645a3ea2cce9f48a","download_count":796,"created_at":"2026-12-01T15:08:42Z","updated_at":"2026-12-01T15:08:44Z"},{"id":817936950,"node_id":"RA_kwDOAi1mvs4wwLo2","name":"doctl-2.12.2-source.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":34132634,"digest":"sha256:07b413bc7a137eef63ed7ae26a64e55dd234e734fe31fa1f9bb2a7e9b501d5c0","download_count":9,"created_at":"2026-12-01T15:08:46Z","updated_at":"2026-12-01T15:08:48Z"},{"id":817936864,"node_id":"RA_kwDOAi1mvs4wwLng","name":"doctl-2.12.2-windows-386.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":24172454,"digest":"sha256:8a6a29000b7bfa885abc7f03893cbee6895315301e701e8caa220a37fc52ea3d","download_count":29,"created_at":"2026-12-01T15:08:44Z","updated_at":"2026-12-01T15:08:46Z"},{"id":817936841,"node_id":"RA_kwDOAi1mvs4wwLnJ","name":"doctl-2.12.2-windows-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":25155949,"digest":"sha256:f461bee2b37719b6e73ded18e2d5166348e3579184e4711a04623406098152d6","download_count":245,"created_at":"2026-12-01T15:08:44Z","updated_at":"2026-12-01T15:08:46Z"},{"id":817936865,"node_id":"RA_kwDOAi1mvs4wwLnh","name":"doctl-2.12.2-windows-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":22907302,"digest":"sha256:50a6270362475187bba339c9a3afcfb6e3d718badcc3c79208d619da73d07231","download_count":37,"created_at":"2026-12-01T15:08:45Z","updated_at":"2026-12-01T15:08:46Z"}],"body":"## Changelog\n* 62e5fa602078d6827c0e7b8889ae2d91262f197e Signup onboarding messages (#2168)\n* 6f47ef4e773e5e2adcaf31329573031097172747 Honor --context when saving signup OAuth credentials (#2167)\n* f35218d48add7bdd39b65f68fbe93ec00251da57 Make doctl signup complete OAuth after registration (#2166)\n\n"}
