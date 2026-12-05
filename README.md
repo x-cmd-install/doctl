@@ -14,11 +14,11 @@ x install doctl
 
 ## Code insight
 
-Total: **1,214,804** lines of code across **4266** files in the top 5 languages.
+Total: **1,215,228** lines of code across **4266** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,135,545 | 164,130 | 120,040 | 3800 |
+| Go | 1,135,969 | 164,168 | 120,087 | 3800 |
 | Xml | 41,939 | 72 | 32 | 324 |
 | Yaml | 12,659 | 75 | 347 | 19 |
 | AssemblyGAS | 12,345 | 1,169 | 2,742 | 67 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.14.0` (2026-12-03)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 3,457 · **Forks**: 556 · **Open issues**: 539 · **Contributors**: 291
+- **Stars**: 3,455 · **Forks**: 559 · **Open issues**: 539 · **Contributors**: 291
 
 ## Totals (cumulative)
 
-- **Releases**: 313 · **Merged PRs**: 1408 · **Open PRs**: 90 · **Closed issues**: 427 · **Open issues**: 112 · **Commits**: 2744
+- **Releases**: 313 · **Merged PRs**: 1411 · **Open PRs**: 88 · **Closed issues**: 427 · **Open issues**: 112 · **Commits**: 2745
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 18 | 53 | 20 | 0 | 1 | 0 |
-| last60d | 2026-10-05 | 34 | 114 | 37 | 0 | 3 | 0 |
-| 90d | 2026-09-05 | 54 | 161 | 52 | 0 | 3 | 0 |
-| last180d | 2026-06-07 | 100 | 228 | 63 | 2 | 7 | 0 |
-| 360d | 2025-12-09 | 100 | 262 | 71 | 6 | 13 | 0 |
-| last720d | 2024-12-14 | 100 | 368 | 84 | 16 | 33 | 303 |
+| 30d | 2026-11-05 | 15 | 56 | 16 | 0 | 1 | 63 |
+| last60d | 2026-10-06 | 33 | 115 | 35 | 0 | 3 | 112 |
+| 90d | 2026-09-06 | 54 | 164 | 50 | 0 | 3 | 141 |
+| last180d | 2026-06-08 | 100 | 230 | 61 | 2 | 7 | 165 |
+| 360d | 2025-12-10 | 100 | 265 | 69 | 6 | 13 | 199 |
+| last720d | 2024-12-15 | 100 | 371 | 82 | 16 | 33 | 304 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for doctl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:27:48Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:11:42Z._
