@@ -14,11 +14,11 @@ x install doctl
 
 ## Code insight
 
-Total: **1,218,057** lines of code across **4271** files in the top 5 languages.
+Total: **1,218,151** lines of code across **4271** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,138,798 | 164,383 | 120,411 | 3805 |
+| Go | 1,138,892 | 164,386 | 120,419 | 3805 |
 | Xml | 41,939 | 72 | 32 | 324 |
 | Yaml | 12,659 | 75 | 347 | 19 |
 | AssemblyGAS | 12,345 | 1,169 | 2,742 | 67 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,456 · **Forks**: 550 · **Open issues**: 539 · **Contributors**: 291
+- **Stars**: 3,457 · **Forks**: 545 · **Open issues**: 539 · **Contributors**: 291
 
 ## Totals (cumulative)
 
-- **Releases**: 316 · **Merged PRs**: 1418 · **Open PRs**: 87 · **Closed issues**: 427 · **Open issues**: 112 · **Commits**: 2752
+- **Releases**: 316 · **Merged PRs**: 1420 · **Open PRs**: 86 · **Closed issues**: 427 · **Open issues**: 112 · **Commits**: 2754
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 18 | 61 | 14 | 0 | 1 | 63 |
-| last60d | 2026-10-09 | 34 | 112 | 32 | 0 | 3 | 105 |
-| 90d | 2026-09-09 | 57 | 166 | 49 | 0 | 3 | 147 |
-| last180d | 2026-06-11 | 100 | 236 | 60 | 2 | 7 | 169 |
-| 360d | 2025-12-13 | 100 | 272 | 68 | 6 | 13 | 206 |
-| last720d | 2024-12-18 | 100 | 377 | 81 | 16 | 33 | 311 |
+| 30d | 2026-11-09 | 18 | 57 | 13 | 0 | 1 | 65 |
+| last60d | 2026-10-10 | 32 | 114 | 31 | 0 | 3 | 107 |
+| 90d | 2026-09-10 | 56 | 167 | 48 | 0 | 3 | 149 |
+| last180d | 2026-06-12 | 100 | 238 | 59 | 2 | 7 | 171 |
+| 360d | 2025-12-14 | 100 | 274 | 67 | 6 | 13 | 208 |
+| last720d | 2024-12-19 | 100 | 379 | 80 | 16 | 33 | 312 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for doctl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:22:03Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:15:40Z._
