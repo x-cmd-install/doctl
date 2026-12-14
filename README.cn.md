@@ -14,11 +14,11 @@ x install doctl
 
 ## 代码洞察
 
-合计: **1,228,103** 行代码（覆盖前 5 种语言、共 **4299** 个文件）。
+合计: **1,228,410** 行代码（覆盖前 5 种语言、共 **4299** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 1,148,843 | 165,062 | 121,551 | 3833 |
+| Go | 1,149,150 | 165,091 | 121,583 | 3833 |
 | Xml | 41,939 | 72 | 32 | 324 |
 | Yaml | 12,659 | 75 | 347 | 19 |
 | AssemblyGAS | 12,345 | 1,169 | 2,742 | 67 |
@@ -42,8 +42,8 @@ x install doctl
 
 ## 发布
 
-- **最新版本**: `v2.17.0` (2026-12-10)
-- **最近提交**: 2026-12-11
+- **最新版本**: `v2.18.0` (2026-12-14)
+- **最近提交**: 2026-12-14
 - **Release 含资产**: 10 个
 
 ## 流行度
@@ -52,33 +52,33 @@ x install doctl
 
 ## 累计统计
 
-- **发布数**: 318 · **已合并 PR**: 1425 · **开放 PR**: 93 · **已关闭 issue**: 427 · **开放 issue**: 112 · **提交数**: 2758
+- **发布数**: 319 · **已合并 PR**: 1426 · **开放 PR**: 93 · **已关闭 issue**: 427 · **开放 issue**: 112 · **提交数**: 2759
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 19 | 51 | 21 | 0 | 1 | 56 |
-| last60d | 2026-10-14 | 30 | 109 | 36 | 0 | 3 | 101 |
-| 90d | 2026-09-14 | 56 | 172 | 54 | 0 | 3 | 150 |
-| last180d | 2026-06-16 | 100 | 242 | 66 | 2 | 7 | 174 |
-| 360d | 2025-12-18 | 100 | 279 | 74 | 6 | 13 | 212 |
-| last720d | 2024-12-23 | 100 | 384 | 87 | 16 | 32 | 316 |
+| 30d | 2026-11-14 | 19 | 52 | 21 | 0 | 1 | 57 |
+| last60d | 2026-10-15 | 29 | 107 | 36 | 0 | 3 | 102 |
+| 90d | 2026-09-15 | 56 | 167 | 54 | 0 | 3 | 151 |
+| last180d | 2026-06-17 | 100 | 243 | 66 | 2 | 7 | 175 |
+| 360d | 2025-12-19 | 100 | 280 | 74 | 6 | 13 | 213 |
+| last720d | 2024-12-24 | 100 | 385 | 87 | 16 | 32 | 317 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [doctl-2.17.0-checksums.sha256](https://github.com/digitalocean/doctl/releases/download/v2.17.0/doctl-2.17.0-checksums.sha256) | 872 B | `other` |
-| [doctl-2.17.0-darwin-amd64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.17.0/doctl-2.17.0-darwin-amd64.tar.gz) | 25.0 MiB | `native/darwin/x64` |
-| [doctl-2.17.0-darwin-arm64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.17.0/doctl-2.17.0-darwin-arm64.tar.gz) | 23.5 MiB | `native/darwin/arm64` |
-| [doctl-2.17.0-linux-386.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.17.0/doctl-2.17.0-linux-386.tar.gz) | 22.7 MiB | `native/unknown` |
-| [doctl-2.17.0-linux-amd64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.17.0/doctl-2.17.0-linux-amd64.tar.gz) | 23.9 MiB | `native/linux/x64` |
-| [doctl-2.17.0-linux-arm64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.17.0/doctl-2.17.0-linux-arm64.tar.gz) | 21.9 MiB | `native/linux/arm64` |
-| [doctl-2.17.0-source.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.17.0/doctl-2.17.0-source.tar.gz) | 32.7 MiB | `native/unknown` |
-| [doctl-2.17.0-windows-386.zip](https://github.com/digitalocean/doctl/releases/download/v2.17.0/doctl-2.17.0-windows-386.zip) | 23.4 MiB | `native/win/x64` |
-| [doctl-2.17.0-windows-amd64.zip](https://github.com/digitalocean/doctl/releases/download/v2.17.0/doctl-2.17.0-windows-amd64.zip) | 24.4 MiB | `native/win/x64` |
-| [doctl-2.17.0-windows-arm64.zip](https://github.com/digitalocean/doctl/releases/download/v2.17.0/doctl-2.17.0-windows-arm64.zip) | 22.2 MiB | `native/win/arm64` |
+| [doctl-2.18.0-checksums.sha256](https://github.com/digitalocean/doctl/releases/download/v2.18.0/doctl-2.18.0-checksums.sha256) | 872 B | `other` |
+| [doctl-2.18.0-darwin-amd64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.18.0/doctl-2.18.0-darwin-amd64.tar.gz) | 25.3 MiB | `native/darwin/x64` |
+| [doctl-2.18.0-darwin-arm64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.18.0/doctl-2.18.0-darwin-arm64.tar.gz) | 23.8 MiB | `native/darwin/arm64` |
+| [doctl-2.18.0-linux-386.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.18.0/doctl-2.18.0-linux-386.tar.gz) | 23.0 MiB | `native/unknown` |
+| [doctl-2.18.0-linux-amd64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.18.0/doctl-2.18.0-linux-amd64.tar.gz) | 24.2 MiB | `native/linux/x64` |
+| [doctl-2.18.0-linux-arm64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.18.0/doctl-2.18.0-linux-arm64.tar.gz) | 22.2 MiB | `native/linux/arm64` |
+| [doctl-2.18.0-source.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.18.0/doctl-2.18.0-source.tar.gz) | 32.7 MiB | `native/unknown` |
+| [doctl-2.18.0-windows-386.zip](https://github.com/digitalocean/doctl/releases/download/v2.18.0/doctl-2.18.0-windows-386.zip) | 23.7 MiB | `native/win/x64` |
+| [doctl-2.18.0-windows-amd64.zip](https://github.com/digitalocean/doctl/releases/download/v2.18.0/doctl-2.18.0-windows-amd64.zip) | 24.6 MiB | `native/win/x64` |
+| [doctl-2.18.0-windows-arm64.zip](https://github.com/digitalocean/doctl/releases/download/v2.18.0/doctl-2.18.0-windows-arm64.zip) | 22.4 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -89,4 +89,4 @@ doctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:15:36Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T16:16:43Z._
