@@ -1,17 +1,3 @@
-- repo: homebrew
-  srcname: doctl
-  visiblename: doctl
-  version: 2.14.0
-  origversion: null
-  status: newest
-  summary: Command-line tool for DigitalOcean
-- repo: homebrew
-  srcname: doctl
-  visiblename: doctl
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Command-line tool for DigitalOcean
 - repo: alpine_3_18
   subrepo: community
   srcname: doctl
@@ -433,21 +419,12 @@
   srcname: doctl
   binname: doctl
   visiblename: doctl
-  version: 2.14.0
-  origversion: 2.14.0-r0
-  status: newest
+  version: 2.16.0
+  origversion: 2.16.0-r0
+  status: outdated
   summary: Official command line interface for the DigitalOcean API
   maintainers:
     - wpsinatra@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: scoop
-  subrepo: main
-  binname: doctl
-  visiblename: doctl
-  version: 2.14.0
-  origversion: null
-  status: newest
   licenses:
     - Apache-2.0
 - repo: alpine_edge
@@ -455,9 +432,9 @@
   srcname: doctl
   binname: doctl-bash-completion
   visiblename: doctl-bash-completion
-  version: 2.14.0
-  origversion: 2.14.0-r0
-  status: newest
+  version: 2.16.0
+  origversion: 2.16.0-r0
+  status: outdated
   summary: Bash completions for doctl
   maintainers:
     - wpsinatra@gmail.com
@@ -468,9 +445,9 @@
   srcname: doctl
   binname: doctl-fish-completion
   visiblename: doctl-fish-completion
-  version: 2.14.0
-  origversion: 2.14.0-r0
-  status: newest
+  version: 2.16.0
+  origversion: 2.16.0-r0
+  status: outdated
   summary: Fish completions for doctl
   maintainers:
     - wpsinatra@gmail.com
@@ -481,9 +458,9 @@
   srcname: doctl
   binname: doctl-zsh-completion
   visiblename: doctl-zsh-completion
-  version: 2.14.0
-  origversion: 2.14.0-r0
-  status: newest
+  version: 2.16.0
+  origversion: 2.16.0-r0
+  status: outdated
   summary: Zsh completions for doctl
   maintainers:
     - wpsinatra@gmail.com
@@ -494,8 +471,8 @@
   srcname: doctl
   binname: doctl
   visiblename: doctl
-  version: 2.14.0
-  origversion: 2.14.0-1
+  version: 2.18.0
+  origversion: 2.18.0-1
   status: newest
   summary: The official command line interface for the DigitalOcean API
   licenses:
@@ -670,22 +647,6 @@
   categories:
     - Unspecified
 - repo: fedora_45
-  subrepo: release
-  srcname: doctl
-  binnames:
-    - doctl
-    - doctl-debuginfo
-    - doctl-debugsource
-  visiblename: doctl
-  version: 1.175.0
-  origversion: 1.175.0-1.fc45
-  status: legacy
-  summary: The official command line interface for the DigitalOcean API
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
-  categories:
-    - Unspecified
-- repo: fedora_45
   subrepo: updates
   srcname: doctl
   binnames:
@@ -696,6 +657,22 @@
   version: 1.179.0
   origversion: 1.179.0-1.fc45
   status: outdated
+  summary: The official command line interface for the DigitalOcean API
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: release
+  srcname: doctl
+  binnames:
+    - doctl
+    - doctl-debuginfo
+    - doctl-debugsource
+  visiblename: doctl
+  version: 1.175.0
+  origversion: 1.175.0-1.fc45
+  status: legacy
   summary: The official command line interface for the DigitalOcean API
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
@@ -722,7 +699,7 @@
   binname: doctl
   visiblename: sysutils/doctl
   version: 2.11.0
-  origversion: null
+  origversion: 2.11.0_1
   status: outdated
   summary: Command line tool for DigitalOcean services
   maintainers:
@@ -794,6 +771,20 @@
   origversion: null
   status: outdated
   summary: Command line client for DigitalOcean
+- repo: homebrew
+  srcname: doctl
+  visiblename: doctl
+  version: 2.18.0
+  origversion: null
+  status: newest
+  summary: Command-line tool for DigitalOcean
+- repo: homebrew
+  srcname: doctl
+  visiblename: doctl
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Command-line tool for DigitalOcean
 - repo: liguros_stable
   srcname: app-admin/doctl
   visiblename: app-admin/doctl
@@ -912,7 +903,7 @@
   srcname: www/doctl
   binname: doctl
   visiblename: doctl
-  version: 2.3.0
+  version: 2.17.0
   origversion: null
   status: outdated
   summary: A command line interface for the DigitalOcean API
@@ -940,8 +931,8 @@
   srcname: doctl
   binname: doctl
   visiblename: doctl
-  version: 2.12.1
-  origversion: 2.12.1-1
+  version: 2.14.1
+  origversion: 2.14.1-1
   status: outdated
   summary: The official command line interface for the DigitalOcean API
   licenses:
@@ -951,8 +942,8 @@
   srcname: doctl
   binname: doctl
   visiblename: doctl
-  version: 2.14.0
-  origversion: 2.14.0-1
+  version: 2.18.0
+  origversion: 2.18.0-1
   status: newest
   summary: The official command line interface for the DigitalOcean API
   licenses:
@@ -1034,6 +1025,15 @@
     - langston.barrett@gmail.com
   licenses:
     - Apache-2.0
+- repo: scoop
+  subrepo: main
+  binname: doctl
+  visiblename: doctl
+  version: 2.18.0
+  origversion: null
+  status: newest
+  licenses:
+    - Apache-2.0
 - repo: solus
   srcname: doctl
   binname: doctl
@@ -1065,9 +1065,9 @@
 - repo: t2
   srcname: doctl
   visiblename: doctl
-  version: 2.12.2
+  version: 2.18.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Official command line interface for the DigitalOcean API
   maintainers:
     - rene@exactco.de
@@ -1079,7 +1079,7 @@
   srcname: doctl
   binname: doctl
   visiblename: doctl
-  version: 2.14.0
+  version: 2.18.0
   origversion: null
   status: newest
   summary: The official command line interface for the DigitalOcean API
