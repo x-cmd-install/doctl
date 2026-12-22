@@ -14,11 +14,11 @@ x install doctl
 
 ## Code insight
 
-Total: **1,232,929** lines of code across **4313** files in the top 5 languages.
+Total: **1,233,108** lines of code across **4316** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,153,668 | 165,570 | 122,224 | 3847 |
+| Go | 1,153,847 | 165,574 | 122,253 | 3850 |
 | Xml | 41,939 | 72 | 32 | 324 |
 | Yaml | 12,659 | 75 | 347 | 19 |
 | AssemblyGAS | 12,345 | 1,169 | 2,742 | 67 |
@@ -42,43 +42,43 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.19.0` (2026-12-17)
-- **Last commit**: 2026-12-18
+- **Latest**: `v2.20.0` (2026-12-21)
+- **Last commit**: 2026-12-21
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 3,459 · **Forks**: 553 · **Open issues**: 539 · **Contributors**: 294
+- **Stars**: 3,458 · **Forks**: 553 · **Open issues**: 539 · **Contributors**: 294
 
 ## Totals (cumulative)
 
-- **Releases**: 320 · **Merged PRs**: 1436 · **Open PRs**: 95 · **Closed issues**: 427 · **Open issues**: 112 · **Commits**: 2769
+- **Releases**: 321 · **Merged PRs**: 1437 · **Open PRs**: 94 · **Closed issues**: 427 · **Open issues**: 112 · **Commits**: 2770
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 16 | 49 | 17 | 0 | 1 | 45 |
-| last60d | 2026-10-22 | 30 | 101 | 33 | 0 | 2 | 98 |
-| 90d | 2026-09-22 | 50 | 162 | 54 | 0 | 3 | 147 |
-| last180d | 2026-06-24 | 100 | 252 | 68 | 2 | 7 | 184 |
-| 360d | 2025-12-26 | 100 | 290 | 76 | 6 | 13 | 223 |
-| last720d | 2024-12-31 | 100 | 395 | 89 | 16 | 32 | 327 |
+| 30d | 2026-11-22 | 17 | 50 | 16 | 0 | 1 | 46 |
+| last60d | 2026-10-23 | 29 | 100 | 30 | 0 | 2 | 99 |
+| 90d | 2026-09-23 | 47 | 161 | 49 | 0 | 3 | 148 |
+| last180d | 2026-06-25 | 100 | 252 | 67 | 2 | 7 | 185 |
+| 360d | 2025-12-27 | 100 | 291 | 75 | 6 | 13 | 224 |
+| last720d | 2025-01-01 | 100 | 396 | 88 | 16 | 32 | 328 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [doctl-2.19.0-checksums.sha256](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-checksums.sha256) | 872 B | `other` |
-| [doctl-2.19.0-darwin-amd64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-darwin-amd64.tar.gz) | 25.4 MiB | `native/darwin/x64` |
-| [doctl-2.19.0-darwin-arm64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-darwin-arm64.tar.gz) | 23.9 MiB | `native/darwin/arm64` |
-| [doctl-2.19.0-linux-386.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-linux-386.tar.gz) | 23.1 MiB | `native/unknown` |
-| [doctl-2.19.0-linux-amd64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-linux-amd64.tar.gz) | 24.3 MiB | `native/linux/x64` |
-| [doctl-2.19.0-linux-arm64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-linux-arm64.tar.gz) | 22.3 MiB | `native/linux/arm64` |
-| [doctl-2.19.0-source.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-source.tar.gz) | 32.8 MiB | `native/unknown` |
-| [doctl-2.19.0-windows-386.zip](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-386.zip) | 23.7 MiB | `native/win/x64` |
-| [doctl-2.19.0-windows-amd64.zip](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-amd64.zip) | 24.7 MiB | `native/win/x64` |
-| [doctl-2.19.0-windows-arm64.zip](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-arm64.zip) | 22.5 MiB | `native/win/arm64` |
+| [doctl-2.20.0-checksums.sha256](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-checksums.sha256) | 872 B | `other` |
+| [doctl-2.20.0-darwin-amd64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-darwin-amd64.tar.gz) | 25.4 MiB | `native/darwin/x64` |
+| [doctl-2.20.0-darwin-arm64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-darwin-arm64.tar.gz) | 23.9 MiB | `native/darwin/arm64` |
+| [doctl-2.20.0-linux-386.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-linux-386.tar.gz) | 23.1 MiB | `native/unknown` |
+| [doctl-2.20.0-linux-amd64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-linux-amd64.tar.gz) | 24.3 MiB | `native/linux/x64` |
+| [doctl-2.20.0-linux-arm64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-linux-arm64.tar.gz) | 22.3 MiB | `native/linux/arm64` |
+| [doctl-2.20.0-source.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-source.tar.gz) | 32.8 MiB | `native/unknown` |
+| [doctl-2.20.0-windows-386.zip](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-windows-386.zip) | 23.8 MiB | `native/win/x64` |
+| [doctl-2.20.0-windows-amd64.zip](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-windows-amd64.zip) | 24.7 MiB | `native/win/x64` |
+| [doctl-2.20.0-windows-arm64.zip](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-windows-arm64.zip) | 22.5 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -89,4 +89,4 @@ Install metadata for doctl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:31:06Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:04:40Z._

@@ -14,11 +14,11 @@ x install doctl
 
 ## 代码洞察
 
-合计: **1,232,929** 行代码（覆盖前 5 种语言、共 **4313** 个文件）。
+合计: **1,233,108** 行代码（覆盖前 5 种语言、共 **4316** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 1,153,668 | 165,570 | 122,224 | 3847 |
+| Go | 1,153,847 | 165,574 | 122,253 | 3850 |
 | Xml | 41,939 | 72 | 32 | 324 |
 | Yaml | 12,659 | 75 | 347 | 19 |
 | AssemblyGAS | 12,345 | 1,169 | 2,742 | 67 |
@@ -42,43 +42,43 @@ x install doctl
 
 ## 发布
 
-- **最新版本**: `v2.19.0` (2026-12-17)
-- **最近提交**: 2026-12-18
+- **最新版本**: `v2.20.0` (2026-12-21)
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 3,459 · **Fork**: 553 · **开放 issue**: 539 · **贡献者**: 294
+- **Star**: 3,458 · **Fork**: 553 · **开放 issue**: 539 · **贡献者**: 294
 
 ## 累计统计
 
-- **发布数**: 320 · **已合并 PR**: 1436 · **开放 PR**: 95 · **已关闭 issue**: 427 · **开放 issue**: 112 · **提交数**: 2769
+- **发布数**: 321 · **已合并 PR**: 1437 · **开放 PR**: 94 · **已关闭 issue**: 427 · **开放 issue**: 112 · **提交数**: 2770
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 16 | 49 | 17 | 0 | 1 | 45 |
-| last60d | 2026-10-22 | 30 | 101 | 33 | 0 | 2 | 98 |
-| 90d | 2026-09-22 | 50 | 162 | 54 | 0 | 3 | 147 |
-| last180d | 2026-06-24 | 100 | 252 | 68 | 2 | 7 | 184 |
-| 360d | 2025-12-26 | 100 | 290 | 76 | 6 | 13 | 223 |
-| last720d | 2024-12-31 | 100 | 395 | 89 | 16 | 32 | 327 |
+| 30d | 2026-11-22 | 17 | 50 | 16 | 0 | 1 | 46 |
+| last60d | 2026-10-23 | 29 | 100 | 30 | 0 | 2 | 99 |
+| 90d | 2026-09-23 | 47 | 161 | 49 | 0 | 3 | 148 |
+| last180d | 2026-06-25 | 100 | 252 | 67 | 2 | 7 | 185 |
+| 360d | 2025-12-27 | 100 | 291 | 75 | 6 | 13 | 224 |
+| last720d | 2025-01-01 | 100 | 396 | 88 | 16 | 32 | 328 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [doctl-2.19.0-checksums.sha256](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-checksums.sha256) | 872 B | `other` |
-| [doctl-2.19.0-darwin-amd64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-darwin-amd64.tar.gz) | 25.4 MiB | `native/darwin/x64` |
-| [doctl-2.19.0-darwin-arm64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-darwin-arm64.tar.gz) | 23.9 MiB | `native/darwin/arm64` |
-| [doctl-2.19.0-linux-386.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-linux-386.tar.gz) | 23.1 MiB | `native/unknown` |
-| [doctl-2.19.0-linux-amd64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-linux-amd64.tar.gz) | 24.3 MiB | `native/linux/x64` |
-| [doctl-2.19.0-linux-arm64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-linux-arm64.tar.gz) | 22.3 MiB | `native/linux/arm64` |
-| [doctl-2.19.0-source.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-source.tar.gz) | 32.8 MiB | `native/unknown` |
-| [doctl-2.19.0-windows-386.zip](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-386.zip) | 23.7 MiB | `native/win/x64` |
-| [doctl-2.19.0-windows-amd64.zip](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-amd64.zip) | 24.7 MiB | `native/win/x64` |
-| [doctl-2.19.0-windows-arm64.zip](https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-arm64.zip) | 22.5 MiB | `native/win/arm64` |
+| [doctl-2.20.0-checksums.sha256](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-checksums.sha256) | 872 B | `other` |
+| [doctl-2.20.0-darwin-amd64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-darwin-amd64.tar.gz) | 25.4 MiB | `native/darwin/x64` |
+| [doctl-2.20.0-darwin-arm64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-darwin-arm64.tar.gz) | 23.9 MiB | `native/darwin/arm64` |
+| [doctl-2.20.0-linux-386.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-linux-386.tar.gz) | 23.1 MiB | `native/unknown` |
+| [doctl-2.20.0-linux-amd64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-linux-amd64.tar.gz) | 24.3 MiB | `native/linux/x64` |
+| [doctl-2.20.0-linux-arm64.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-linux-arm64.tar.gz) | 22.3 MiB | `native/linux/arm64` |
+| [doctl-2.20.0-source.tar.gz](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-source.tar.gz) | 32.8 MiB | `native/unknown` |
+| [doctl-2.20.0-windows-386.zip](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-windows-386.zip) | 23.8 MiB | `native/win/x64` |
+| [doctl-2.20.0-windows-amd64.zip](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-windows-amd64.zip) | 24.7 MiB | `native/win/x64` |
+| [doctl-2.20.0-windows-arm64.zip](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-windows-arm64.zip) | 22.5 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -89,4 +89,4 @@ doctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:31:07Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:04:40Z._
