@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,458 · **Forks**: 555 · **Open issues**: 539 · **Contributors**: 294
+- **Stars**: 3,459 · **Forks**: 556 · **Open issues**: 539 · **Contributors**: 294
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 16 | 36 | 24 | 0 | 1 | 46 |
-| last60d | 2026-10-26 | 28 | 96 | 37 | 0 | 2 | 99 |
-| 90d | 2026-09-26 | 44 | 154 | 55 | 0 | 3 | 148 |
-| last180d | 2026-06-28 | 100 | 251 | 75 | 2 | 7 | 185 |
-| 360d | 2025-12-30 | 100 | 291 | 83 | 6 | 13 | 224 |
-| last720d | 2025-01-04 | 100 | 395 | 96 | 16 | 32 | 328 |
+| 30d | 2026-11-26 | 14 | 35 | 23 | 0 | 1 | 46 |
+| last60d | 2026-10-27 | 27 | 94 | 37 | 0 | 2 | 99 |
+| 90d | 2026-09-27 | 44 | 153 | 55 | 0 | 3 | 148 |
+| last180d | 2026-06-29 | 100 | 250 | 75 | 2 | 7 | 185 |
+| 360d | 2025-12-31 | 100 | 291 | 83 | 6 | 13 | 224 |
+| last720d | 2025-01-05 | 100 | 395 | 96 | 16 | 32 | 328 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for doctl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:24:50Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:57:46Z._
