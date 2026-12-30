@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 13 | 35 | 27 | 0 | 2 | 26 |
-| last60d | 2026-10-30 | 26 | 88 | 39 | 0 | 3 | 95 |
-| 90d | 2026-09-30 | 44 | 147 | 56 | 0 | 4 | 138 |
-| last180d | 2026-07-02 | 100 | 250 | 79 | 2 | 7 | 184 |
-| 360d | 2026-01-03 | 100 | 291 | 86 | 6 | 13 | 223 |
-| last720d | 2025-01-08 | 100 | 394 | 99 | 15 | 33 | 327 |
+| 30d | 2026-11-30 | 13 | 35 | 27 | 0 | 2 | 26 |
+| last60d | 2026-10-31 | 26 | 88 | 39 | 0 | 3 | 95 |
+| 90d | 2026-10-01 | 44 | 144 | 56 | 0 | 4 | 138 |
+| last180d | 2026-07-03 | 100 | 250 | 79 | 2 | 6 | 184 |
+| 360d | 2026-01-04 | 100 | 291 | 86 | 6 | 13 | 223 |
+| last720d | 2025-01-09 | 100 | 394 | 99 | 15 | 33 | 327 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for doctl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:43:14Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:25:42Z._
