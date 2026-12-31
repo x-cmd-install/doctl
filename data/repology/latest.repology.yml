@@ -419,9 +419,9 @@
   srcname: doctl
   binname: doctl
   visiblename: doctl
-  version: 2.16.0
-  origversion: 2.16.0-r0
-  status: outdated
+  version: 2.20.0
+  origversion: 2.20.0-r0
+  status: newest
   summary: Official command line interface for the DigitalOcean API
   maintainers:
     - wpsinatra@gmail.com
@@ -432,9 +432,9 @@
   srcname: doctl
   binname: doctl-bash-completion
   visiblename: doctl-bash-completion
-  version: 2.16.0
-  origversion: 2.16.0-r0
-  status: outdated
+  version: 2.20.0
+  origversion: 2.20.0-r0
+  status: newest
   summary: Bash completions for doctl
   maintainers:
     - wpsinatra@gmail.com
@@ -445,9 +445,9 @@
   srcname: doctl
   binname: doctl-fish-completion
   visiblename: doctl-fish-completion
-  version: 2.16.0
-  origversion: 2.16.0-r0
-  status: outdated
+  version: 2.20.0
+  origversion: 2.20.0-r0
+  status: newest
   summary: Fish completions for doctl
   maintainers:
     - wpsinatra@gmail.com
@@ -458,9 +458,9 @@
   srcname: doctl
   binname: doctl-zsh-completion
   visiblename: doctl-zsh-completion
-  version: 2.16.0
-  origversion: 2.16.0-r0
-  status: outdated
+  version: 2.20.0
+  origversion: 2.20.0-r0
+  status: newest
   summary: Zsh completions for doctl
   maintainers:
     - wpsinatra@gmail.com
@@ -471,8 +471,8 @@
   srcname: doctl
   binname: doctl
   visiblename: doctl
-  version: 2.18.0
-  origversion: 2.18.0-1
+  version: 2.20.0
+  origversion: 2.20.0-1
   status: newest
   summary: The official command line interface for the DigitalOcean API
   licenses:
@@ -486,22 +486,6 @@
   summary: The official command line interface for the DigitalOcean API.
   licenses:
     - Apache-2.0
-- repo: fedora_40
-  subrepo: release
-  srcname: doctl
-  binnames:
-    - doctl
-    - doctl-debuginfo
-    - doctl-debugsource
-  visiblename: doctl
-  version: 1.104.0
-  origversion: 1.104.0-1.fc40
-  status: legacy
-  summary: The official command line interface for the DigitalOcean API
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: doctl
@@ -518,7 +502,7 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: fedora_41
+- repo: fedora_40
   subrepo: release
   srcname: doctl
   binnames:
@@ -527,7 +511,7 @@
     - doctl-debugsource
   visiblename: doctl
   version: 1.104.0
-  origversion: 1.104.0-3.fc41
+  origversion: 1.104.0-1.fc40
   status: legacy
   summary: The official command line interface for the DigitalOcean API
   licenses:
@@ -548,6 +532,34 @@
   summary: The official command line interface for the DigitalOcean API
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
+  categories:
+    - Unspecified
+- repo: termux
+  srcname: doctl
+  binname: doctl
+  visiblename: doctl
+  version: 2.20.0
+  origversion: null
+  status: newest
+  summary: The official command line interface for the DigitalOcean API
+  maintainers:
+    - gouranga.das.khulna@gmail.com
+  categories:
+    - Cloud
+- repo: fedora_41
+  subrepo: release
+  srcname: doctl
+  binnames:
+    - doctl
+    - doctl-debuginfo
+    - doctl-debugsource
+  visiblename: doctl
+  version: 1.104.0
+  origversion: 1.104.0-3.fc41
+  status: legacy
+  summary: The official command line interface for the DigitalOcean API
+  licenses:
+    - Apache-2.0
   categories:
     - Unspecified
 - repo: fedora_42
@@ -686,8 +698,8 @@
     - doctl-debuginfo
     - doctl-debugsource
   visiblename: doctl
-  version: 2.0.0
-  origversion: 2.0.0-1.fc46
+  version: 2.18.0
+  origversion: 2.18.0-1.fc46
   status: outdated
   summary: The official command line interface for the DigitalOcean API
   licenses:
@@ -774,7 +786,7 @@
 - repo: homebrew
   srcname: doctl
   visiblename: doctl
-  version: 2.18.0
+  version: 2.20.0
   origversion: null
   status: newest
   summary: Command-line tool for DigitalOcean
@@ -880,6 +892,19 @@
     - MPL-2.0
   categories:
     - app-admin
+- repo: t2
+  srcname: doctl
+  visiblename: doctl
+  version: 2.20.0
+  origversion: null
+  status: newest
+  summary: Official command line interface for the DigitalOcean API
+  maintainers:
+    - rene@exactco.de
+  licenses:
+    - APL
+  categories:
+    - extra/base
 - repo: liguros_develop
   srcname: app-admin/doctl
   visiblename: app-admin/doctl
@@ -920,8 +945,8 @@
   srcname: doctl
   binname: doctl
   visiblename: doctl
-  version: 2.5.0
-  origversion: 2.5.0-1
+  version: 2.18.0
+  origversion: 2.18.0-1
   status: outdated
   summary: The official command line interface for the DigitalOcean API
   licenses:
@@ -931,9 +956,9 @@
   srcname: doctl
   binname: doctl
   visiblename: doctl
-  version: 2.14.1
-  origversion: 2.14.1-1
-  status: outdated
+  version: 2.20.0
+  origversion: 2.20.0-1
+  status: newest
   summary: The official command line interface for the DigitalOcean API
   licenses:
     - Apache-2.0
@@ -942,8 +967,8 @@
   srcname: doctl
   binname: doctl
   visiblename: doctl
-  version: 2.18.0
-  origversion: 2.18.0-1
+  version: 2.20.0
+  origversion: 2.20.0-1
   status: newest
   summary: The official command line interface for the DigitalOcean API
   licenses:
@@ -1029,7 +1054,7 @@
   subrepo: main
   binname: doctl
   visiblename: doctl
-  version: 2.18.0
+  version: 2.20.0
   origversion: null
   status: newest
   licenses:
@@ -1062,29 +1087,6 @@
     - Apache-2.0
   categories:
     - debug
-- repo: t2
-  srcname: doctl
-  visiblename: doctl
-  version: 2.18.0
-  origversion: null
-  status: newest
-  summary: Official command line interface for the DigitalOcean API
-  maintainers:
-    - rene@exactco.de
-  licenses:
-    - APL
-  categories:
-    - extra/base
-- repo: termux
-  srcname: doctl
-  binname: doctl
-  visiblename: doctl
-  version: 2.18.0
-  origversion: null
-  status: newest
-  summary: The official command line interface for the DigitalOcean API
-  maintainers:
-    - gouranga.das.khulna@gmail.com
 - repo: void_x86_64
   subrepo: x86_64
   srcname: doctl
