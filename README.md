@@ -14,11 +14,11 @@ x install doctl
 
 ## Code insight
 
-Total: **1,233,108** lines of code across **4316** files in the top 5 languages.
+Total: **1,233,252** lines of code across **4317** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,153,847 | 165,574 | 122,253 | 3850 |
+| Go | 1,153,991 | 165,591 | 122,273 | 3851 |
 | Xml | 41,939 | 72 | 32 | 324 |
 | Yaml | 12,659 | 75 | 347 | 19 |
 | AssemblyGAS | 12,345 | 1,169 | 2,742 | 67 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.20.0` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-31
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 3,459 · **Forks**: 559 · **Open issues**: 540 · **Contributors**: 294
+- **Stars**: 3,459 · **Forks**: 560 · **Open issues**: 540 · **Contributors**: 295
 
 ## Totals (cumulative)
 
-- **Releases**: 321 · **Merged PRs**: 1437 · **Open PRs**: 106 · **Closed issues**: 427 · **Open issues**: 113 · **Commits**: 2770
+- **Releases**: 321 · **Merged PRs**: 1438 · **Open PRs**: 106 · **Closed issues**: 427 · **Open issues**: 113 · **Commits**: 2771
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 13 | 29 | 26 | 0 | 1 | 26 |
-| last60d | 2026-11-01 | 26 | 88 | 40 | 0 | 3 | 95 |
-| 90d | 2026-10-02 | 42 | 144 | 57 | 0 | 4 | 138 |
-| last180d | 2026-07-04 | 100 | 250 | 79 | 2 | 6 | 184 |
-| 360d | 2026-01-05 | 100 | 291 | 87 | 6 | 13 | 223 |
-| last720d | 2025-01-10 | 100 | 394 | 100 | 15 | 33 | 327 |
+| 30d | 2026-12-02 | 10 | 27 | 25 | 0 | 1 | 27 |
+| last60d | 2026-11-02 | 26 | 87 | 38 | 0 | 3 | 96 |
+| 90d | 2026-10-03 | 42 | 145 | 56 | 0 | 4 | 139 |
+| last180d | 2026-07-05 | 100 | 251 | 79 | 2 | 6 | 185 |
+| 360d | 2026-01-06 | 100 | 292 | 87 | 6 | 13 | 224 |
+| last720d | 2025-01-11 | 100 | 395 | 100 | 15 | 32 | 328 |
 
 ## Release assets
 
@@ -82,7 +82,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **81** distros on [repology.org](https://repology.org/project/doctl). **11** are ✅ on the latest upstream release, **57** are ⚠️ on an older version.
+Reported by **81** distros on [repology.org](https://repology.org/project/doctl). **12** are ✅ on the latest upstream release, **56** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -102,4 +102,4 @@ Install metadata for doctl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:24:40Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:50:14Z._
