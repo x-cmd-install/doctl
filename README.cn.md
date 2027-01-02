@@ -48,7 +48,7 @@ x install doctl
 
 ## 流行度
 
-- **Star**: 3,459 · **Fork**: 560 · **开放 issue**: 540 · **贡献者**: 295
+- **Star**: 3,458 · **Fork**: 560 · **开放 issue**: 540 · **贡献者**: 295
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install doctl
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 10 | 27 | 25 | 0 | 1 | 27 |
-| last60d | 2026-11-02 | 26 | 87 | 38 | 0 | 3 | 96 |
-| 90d | 2026-10-03 | 42 | 145 | 56 | 0 | 4 | 139 |
-| last180d | 2026-07-05 | 100 | 251 | 79 | 2 | 6 | 185 |
-| 360d | 2026-01-06 | 100 | 292 | 87 | 6 | 13 | 224 |
-| last720d | 2025-01-11 | 100 | 395 | 100 | 15 | 32 | 328 |
+| 30d | 2026-12-03 | 10 | 23 | 25 | 0 | 1 | 27 |
+| last60d | 2026-11-03 | 26 | 85 | 38 | 0 | 3 | 96 |
+| 90d | 2026-10-04 | 42 | 145 | 56 | 0 | 4 | 139 |
+| last180d | 2026-07-06 | 100 | 251 | 79 | 2 | 6 | 185 |
+| 360d | 2026-01-07 | 100 | 292 | 87 | 6 | 13 | 224 |
+| last720d | 2025-01-12 | 100 | 395 | 100 | 15 | 32 | 328 |
 
 ## Release 资产
 
@@ -80,19 +80,6 @@ x install doctl
 | [doctl-2.20.0-windows-amd64.zip](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-windows-amd64.zip) | 24.7 MiB | `native/win/x64` |
 | [doctl-2.20.0-windows-arm64.zip](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-windows-arm64.zip) | 22.5 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/doctl) 上共有 **81** 个发行版报告此项目。**12** 个 ✅ 已是最新上游版本，**56** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `2.20.0` | ✅ latest |
-| Homebrew | `2.20.0` | ✅ latest |
-| Fedora rawhide | `2.18.0` | ⚠️ outdated |
-| Nix unstable | `1.169.0` | ⚠️ outdated |
-| Void | `1.166.0` | ⚠️ outdated |
-| Alpine edge | `2.20.0` | ✅ latest |
-
 ## 改进这些数据
 
 doctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `doctl` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -102,4 +89,4 @@ doctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:50:15Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:31:36Z._

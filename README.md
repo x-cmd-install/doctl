@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,459 · **Forks**: 560 · **Open issues**: 540 · **Contributors**: 295
+- **Stars**: 3,458 · **Forks**: 560 · **Open issues**: 540 · **Contributors**: 295
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 10 | 27 | 25 | 0 | 1 | 27 |
-| last60d | 2026-11-02 | 26 | 87 | 38 | 0 | 3 | 96 |
-| 90d | 2026-10-03 | 42 | 145 | 56 | 0 | 4 | 139 |
-| last180d | 2026-07-05 | 100 | 251 | 79 | 2 | 6 | 185 |
-| 360d | 2026-01-06 | 100 | 292 | 87 | 6 | 13 | 224 |
-| last720d | 2025-01-11 | 100 | 395 | 100 | 15 | 32 | 328 |
+| 30d | 2026-12-03 | 10 | 23 | 25 | 0 | 1 | 27 |
+| last60d | 2026-11-03 | 26 | 85 | 38 | 0 | 3 | 96 |
+| 90d | 2026-10-04 | 42 | 145 | 56 | 0 | 4 | 139 |
+| last180d | 2026-07-06 | 100 | 251 | 79 | 2 | 6 | 185 |
+| 360d | 2026-01-07 | 100 | 292 | 87 | 6 | 13 | 224 |
+| last720d | 2025-01-12 | 100 | 395 | 100 | 15 | 32 | 328 |
 
 ## Release assets
 
@@ -80,19 +80,6 @@ Lowest-scoring checks:
 | [doctl-2.20.0-windows-amd64.zip](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-windows-amd64.zip) | 24.7 MiB | `native/win/x64` |
 | [doctl-2.20.0-windows-arm64.zip](https://github.com/digitalocean/doctl/releases/download/v2.20.0/doctl-2.20.0-windows-arm64.zip) | 22.5 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **81** distros on [repology.org](https://repology.org/project/doctl). **12** are ✅ on the latest upstream release, **56** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.20.0` | ✅ latest |
-| Homebrew | `2.20.0` | ✅ latest |
-| Fedora rawhide | `2.18.0` | ⚠️ outdated |
-| Nix unstable | `1.169.0` | ⚠️ outdated |
-| Void | `1.166.0` | ⚠️ outdated |
-| Alpine edge | `2.20.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for doctl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `doctl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +89,4 @@ Install metadata for doctl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:50:14Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:31:35Z._
